@@ -5,15 +5,16 @@ change.
 
 ## Current Phase
 
-- Feature 02: TBD
+- Feature 02: Editor Chrome (Navbar, Sidebar & Dialog Pattern)
 
 ## Current Goal
 
-- Define the immediate implementation goal here.
+- Feature 02 is fully implemented. Moving on to Feature 03.
 
 ## Completed
 
 - Feature 01: Design System — shadcn/ui installed and configured for Tailwind v4, dark-only theme tokens in globals.css, Button/Card/Dialog/Input/Tabs/Textarea/ScrollArea components added to components/ui/, lucide-react installed, lib/utils.ts cn() helper in place. TypeScript compiles clean.
+- Feature 02: Editor Chrome — Created `editor-navbar.tsx` with sidebar toggle button (using PanelLeftOpen and PanelLeftClose icons) and `project-sidebar.tsx` with sliding layout, header, custom Tabs (My Projects, Shared), and a "New Project" button. Successfully integrated both components into the Next.js root layout via a stateful client wrapper `editor-layout.tsx` while keeping `layout.tsx` as a Server Component to preserve metadata exports. TypeScript compiles clean, 0 lint warnings/errors.
 
 ## In Progress
 
@@ -21,7 +22,7 @@ change.
 
 ## Next Up
 
-- Feature 02 (TBD)
+- Feature 03 (TBD)
 
 ## Open Questions
 
